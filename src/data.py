@@ -2,7 +2,7 @@ from pathlib import Path
 import pandas as pd
 
 DATA_URL = (
-    "https://raw.githubusercontent.com/blastchar/telco-customer-churn/"
+    "https://raw.githubusercontent.com/MainakRepositor/Datasets/"
     "master/WA_Fn-UseC_-Telco-Customer-Churn.csv"
 )
 
