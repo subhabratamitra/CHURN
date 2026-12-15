@@ -1,1 +1,0 @@
-# CustomerIQ source package
