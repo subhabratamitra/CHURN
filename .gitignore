@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+.pytest_cache/
+.ipynb_checkpoints/
+.DS_Store
+.env
+data/raw/*.csv
+data/processed/
+artifacts/*.joblib
+reports/*.csv
+reports/*.json
+reports/*.png
